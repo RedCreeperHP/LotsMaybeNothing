@@ -1,4 +1,4 @@
-**The Github page does not get updated as much as the other platforms, if you want the most up to date version of the texture pack and roadmap go to the [Modrinth](https://modrinth.com/resourcepack/lotsmaybenothing) page.**
+**_*The Github page does not get updated as much as the other platforms, if you want the most up to date version of the texture pack and roadmap go to the [Modrinth](https://modrinth.com/resourcepack/lotsmaybenothing) page._**
 
 Welcome to **LotsMaybeNothing**! This is a simplistic texture pack that makes everything very simple.
 
