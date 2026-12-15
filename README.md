@@ -1,38 +1,21 @@
-Welcome to **LotMaybeNothing**! This is a simplistic texture pack that makes everything very simple.
+**The Github page does not get updated as much as the other platforms, if you want the most up to date version of the texture pack and roadmap go to the [Modrinth](https://modrinth.com/resourcepack/lotsmaybenothing) page.**
 
-That's about it. Right now it's in beta so not everything is textured yet. Be sure to sick around to see it to completion!
+Welcome to **LotsMaybeNothing**! This is a simplistic texture pack that makes everything very simple.
+
+That's about it. Right now it's in beta so not everything is textured yet. Be sure to stick around to see it to completion!
 
 There's now a Bedrock port of LMN go check it out! - [LotsMaybeNothing Bedrock Edition](https://www.planetminecraft.com/texture-pack/lotsmaybenothing-bedrock-version/)
 
-There are now some extra stuff here! Like [Bedrock Dev Builds](https://github.com/RedCreeperHP/LotsMaybeNothing/tree/Bedrock-Dev-Builds) or the [Back to Old Texture pack](https://github.com/RedCreeperHP/LotsMaybeNothing/tree/Extra-Stuff). There will probably be much more stuff here in the future!
-
 ## LMN Roadmap
 
-**_*Updates may release late if I can't finish it in time._**
+**_*Updates may release late if I can't finish them in time._**
 
-**_*Texture goals, release dates, and release times can be changed at anytime, some of these goal are not fully considered yet._**
+**_*Texture goals, release dates, and release times can be changed at any time, some of these goal are not fully considered yet._**
 
-<details>
-<summary>BETA Halloween Update 3.5 Goal - Working On</summary>
- 
-**Releases: 10/24/2026 - 5:00PM (CST)**
-
-**Update Type: Halloween!**
-
-## Changes:
- - Frog
- - All froglights
- - All sculk
- - Sniffer
- - Torchflower
- - Snow Golem
- - Halloween Retextures
- - And more!
-
-</details>
+**If you want teasers for the next update be sure to follow the [TikTok](https://www.tiktok.com/@redlessdev)**
 
 <details>
-<summary>BETA Christmas Update 3.6 Goal - Not Started</summary>
+<summary>BETA Christmas Update 3.6 Goal - Working On</summary>
 
 **Releases: 12/19/2026 - 5:00PM (CST)**
 
@@ -48,6 +31,23 @@ There are now some extra stuff here! Like [Bedrock Dev Builds](https://github.co
 
 </details>
 
+<details>
+<summary>BETA Anniversary! Update 3.7 Goal - Not Started</summary>
+
+**Releases: 01/28/2027 - 7:49PM (CST)**
+
+**Update Type: Anniversary!!**
+
+## Changes:
+ - All Shulker Boxes
+ - Pink Petals
+ - Wildflowers
+ - Both Trial Keys
+ - Anniversary Retextures
+ - And more!
+
+</details>
+
 Green = Released, Red = Delayed
 
-![LMN Roadmap (JAVA)](https://cdn.modrinth.com/data/cached_images/cb2e594c0f7ff43d01c11299f33677e044e386fc.png)
+![LMN Roadmap (JAVA)](https://cdn.modrinth.com/data/cached_images/3c10ee260821014072a9589091d91b21a38863dd.png)
